@@ -156,8 +156,8 @@ func structured(base, path, title, description, version string) string {
 		"operatingSystem": "Linux, macOS, Windows", "license": "https://www.apache.org/licenses/LICENSE-2.0",
 		"downloadUrl": base + "/download/", "image": base + "/assets/social-card.png",
 		"screenshot": base + "/assets/screens/dashboard." + map[bool]string{false: "webp", true: "png"}[pngFallback],
-		"offers":      map[string]any{"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-		"publisher":   maker, "codeRepository": "https://github.com/BioDream-LLC/bitvoice",
+		"offers":     map[string]any{"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+		"publisher":  maker, "codeRepository": "https://github.com/BioDream-LLC/bitvoice",
 	}
 	if version != "" {
 		app["softwareVersion"] = strings.TrimPrefix(version, "v")
